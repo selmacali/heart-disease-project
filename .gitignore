@@ -1,0 +1,19 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+
+# virtual environment
+venv/
+.env/
+
+# macOS
+.DS_Store
+
+# logs
+*.log
+
+# large dataset (istersen)
+data/
